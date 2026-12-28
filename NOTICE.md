@@ -1,3 +1,3 @@
 ## License scope
 
-The [MIT-X-1.1 license](LICENSE) applies to original student work. Course materials and third-party data retain their respective terms.
+The [MIT-X-1.2 license](LICENSE) applies to original student work. Course materials and third-party data retain their respective terms.
